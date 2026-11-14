@@ -1,0 +1,45 @@
+{
+  "collection": "release-431-verification-evidence",
+  "release": {
+    "tag": "v2026.11.1.431",
+    "publishedAt": "2026-11-13T23:06:58Z",
+    "url": "https://github.com/Ding-Ding-Projects/home-assistant-material/releases/tag/v2026.11.1.431",
+    "captureInReleaseAssets": false
+  },
+  "disclosure": "These two synthetic captures were recorded after the release publication and bind to separate source revisions. They are not proof of release asset contents or real device/provider activity.",
+  "screenshots": [
+    {
+      "id": "todo-action",
+      "file": "assets/todo-dc71-browser.png",
+      "width": 1440,
+      "height": 1000,
+      "sourceRevision": "dc71e1cf9bf5d300a5fbea9ac70eb2fae34129f9",
+      "sourceUrl": "https://github.com/Ding-Ding-Projects/home-assistant-material/commit/dc71e1cf9bf5d300a5fbea9ac70eb2fae34129f9",
+      "captureStartedAt": "2026-11-13T23:39:22.379Z",
+      "captureEndedAt": "2026-11-13T23:39:22.440Z",
+      "receiptSha256": "2A26E32E0213104888942D1B2FD1E4870368489FDE6C5237823C9A073A665BB8",
+      "imageSha256": "BC30B9C26D571E963E0E12A940A2F48C2D8B10F46FD21120BD709CDFA5ED18B1",
+      "syntheticData": true,
+      "realDeviceOrProviderAction": false
+    },
+    {
+      "id": "receiver-action",
+      "file": "assets/yamaha-result.png",
+      "width": 1440,
+      "height": 1000,
+      "sourceRevision": "69f0bbfc3c4f3b0ac14f8faefd9c6b6293fe331d",
+      "sourceUrl": "https://github.com/Ding-Ding-Projects/home-assistant-material/commit/69f0bbfc3c4f3b0ac14f8faefd9c6b6293fe331d",
+      "captureStartedAt": "2026-11-14T00:13:36.113Z",
+      "captureEndedAt": "2026-11-14T00:13:36.177Z",
+      "receiptSha256": "CB01978099152E89EB58425FE821A6C2083BC487837F43A1D1272E11B32C99F2",
+      "imageSha256": "0EFE13AAC796C45B9A7547E50BA1A64B9AB35BB7B866387510E9FC9F7B942DF1",
+      "syntheticData": true,
+      "realDeviceOrProviderAction": false
+    }
+  ],
+  "excluded": {
+    "todo-b288-browser.png": "Near-duplicate excluded. RGB comparison with todo-dc71-browser.png found 233 differing pixels in bounds 950,530,976,541 at 1440x1000.",
+    "olderPublishedCaptures": "Omitted because individual provenance could not be reviewed in this pass.",
+    "privateAnnouncementImages": "Excluded from public delivery."
+  }
+}
