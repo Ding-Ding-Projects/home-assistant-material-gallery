@@ -13,3 +13,10 @@
 - [ ] Implement complete RegexBuddy parity for the gallery search builder.
 - [ ] Complete persistent appearance controls, language modes, keyboard and touch acceptance, and documented recovery behavior.
 - [ ] Verify the built and deployed gallery at supported narrow and wide layouts, including accessibility, console, network, and overflow checks.
+## Gallery refresh on November 15, 2026
+
+- [x] Review the gallery and source project visibility, the Pages route, and the existing direct source link.
+- [x] Inspect 81 eligible synthetic capture entries and verify 67 unique image hashes.
+- [x] Record candidate status, available capture times, exclusions, and verification limits.
+- [ ] Push the content to `main` and verify the deployed home page and every included image.
+- [ ] Publish a normal release with a static archive bound to the verified source.
