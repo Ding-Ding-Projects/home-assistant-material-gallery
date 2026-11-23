@@ -23,9 +23,13 @@
 
 ## Gallery refresh on November 22, 2026
 
-- [x] Verify the public source commits and receipts for two synthetic 547 dashboard captures and two public demo captures.
-- [x] Inspect all four images, verify their SHA-256 hashes and dimensions, and confirm no PNG metadata chunks are present.
-- [x] Add the four captures to the gallery inventory with explicit synthetic-data disclosures and source links.
-- [ ] Review and disposition all 195 additional private candidate rows individually.
-- [ ] Push the first verified group and verify the deployed home page and four image responses.
-- [ ] Publish a normal release with a static archive bound to the verified source.
+- [x] Verify public source commits and producer receipts for the 547 dashboard pair and public demo captures.
+- [x] Inspect the first four images, verify hashes and dimensions, and confirm no PNG metadata chunks are present.
+- [x] Add the first four captures with synthetic-data disclosures and source links.
+- [x] Publish the first group and verify the live page, manifest, and all four image responses.
+- [x] Verify the source project's direct gallery link remains current.
+- [x] Bind seven stock verification captures to the public 2026.11.2.548 source release and matching image receipt.
+- [x] Review those seven pixels, hashes, dimensions, and PNG metadata; record that capture times are unavailable.
+- [x] Add the seven captures with synthetic-data and not-release-asset disclosures.
+- [ ] Publish the seven-image group and verify the updated live page, manifest, image responses, and build.
+- [ ] Review and disposition remaining candidate captures individually before further publication.
