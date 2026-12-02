@@ -31,5 +31,11 @@
 - [x] Bind seven stock verification captures to the public 2026.11.2.548 source release and matching image receipt.
 - [x] Review those seven pixels, hashes, dimensions, and PNG metadata; record that capture times are unavailable.
 - [x] Add the seven captures with synthetic-data and not-release-asset disclosures.
-- [ ] Publish the seven-image group and verify the updated live page, manifest, image responses, and build.
+- [x] Publish the seven-image group and verify the updated live page, manifest, image responses, and build.
 - [ ] Review and disposition remaining candidate captures individually before further publication.
+
+## Build 591 demo evidence, December 2, 2026
+
+- [x] Verify the seven Chromium PNGs and one WebKit PNG against the original evidence and public source.
+- [x] Assemble the reviewed records and preserve all 92 earlier entries and their assets.
+- [ ] Confirm public deployment of this revision and the downloadable static gallery archive. The release record provides the final evidence.
