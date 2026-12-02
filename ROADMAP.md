@@ -38,4 +38,5 @@
 
 - [x] Verify the seven Chromium PNGs and one WebKit PNG against the original evidence and public source.
 - [x] Assemble the reviewed records and preserve all 92 earlier entries and their assets.
-- [ ] Confirm public deployment of this revision and the downloadable static gallery archive. The release record provides the final evidence.
+- [x] Confirm [public deployment](https://github.com/Ding-Ding-Projects/home-assistant-material-gallery/actions/runs/46829725756), all 86 image hashes, and the [downloadable static archive](https://github.com/Ding-Ding-Projects/home-assistant-material-gallery/releases/tag/v2026.12.2.1).
+- [ ] Keep source hashes inside 360-pixel cards and verify both widths. [Tracked layout issue](https://github.com/Ding-Ding-Projects/home-assistant-material-gallery/issues/3)
